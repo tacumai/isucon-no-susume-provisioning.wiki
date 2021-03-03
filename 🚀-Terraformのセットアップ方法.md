@@ -44,8 +44,7 @@ cd isucon-no-susume-provisioning
 
 #### 🗝 3-1. サービスアカウントをマネージドコンソールで作成
 🗝 必要な権限（後日IAM名に変えます。とりいそぎ。）
-- `roles/compute.instanceAdmin`
-- `roles/compute.networkAdmin`
+- 基本ロール: 編集者
 
 サービスアカウントを作成したら、JSONキーを発行し、中身をクリップボードに貼り付けてください。  
 以下、作業を行なってください。
